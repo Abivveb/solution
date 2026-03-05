@@ -1,38 +1,71 @@
-.App {
-  text-align: center;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+body {
+    font-family: system-ui;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.container {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
 }
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+span {
+    color: rgb(92, 92, 255);
+    font-size: 24px;
 }
-
-.App-link {
-  color: #61dafb;
+.bg {
+    height: 80%;
+    width: 80%;
+    padding: 10% 10% 0;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
 }
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.table {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+}
+.items {
+    display: flex;
+}
+.item {
+    height: 200px;
+    width: 200px;
+    position: relative;
+    cursor: grab;
+}
+.item:active {
+    cursor: grabbing;
+}
+.item img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    pointer-events: none; 
+    transform: scale(1.6);
+}
+.question {
+    position: absolute;
+    bottom: -50px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+}
+.question > div {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.question input {
+    width: 40px;
+    padding: 2px;
 }

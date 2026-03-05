@@ -1,0 +1,64 @@
+.scale-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.box {
+    position: absolute;
+    top: -160px;
+    height: 200px;
+    width: 200px;
+    transition: .3s;
+    z-index: 2;
+}
+
+.box img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+    pointer-events: none;
+    transform: scale(1.6);
+}
+
+.scale-body {
+    height: 150px;
+    width: 150px;
+    background-size: cover;
+    display: flex;
+    padding: 10px 0 0;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.scale-top {
+    width: 200px;
+    height: 40px;
+    transform: scale(1.1);
+    position: relative;
+    top: 0;
+    transition: .3s;
+    z-index: 1;
+}
+
+.scale-arrow {
+    height: 30px;
+    width: 4px;
+    background-size: cover;
+    position: absolute;
+    top: 34%;
+    transform-origin: bottom center;
+    transform: rotateZ(0deg);
+    transition: .5s;
+}
+
+.circle {
+    height: 15px;
+    width: 15px;
+    background-size: cover;
+    z-index: 10;
+}
